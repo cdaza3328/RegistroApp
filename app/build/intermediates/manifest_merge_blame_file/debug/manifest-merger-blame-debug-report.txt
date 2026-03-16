@@ -1,0 +1,87 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.registrationapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\app\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="34" />
+9-->C:\app\app\src\main\AndroidManifest.xml
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\GradleFiles\caches\transforms-4\ea90a816403cf35059eab0be5df25c92\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.registrationapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\GradleFiles\caches\transforms-4\ea90a816403cf35059eab0be5df25c92\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\GradleFiles\caches\transforms-4\ea90a816403cf35059eab0be5df25c92\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.registrationapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\GradleFiles\caches\transforms-4\ea90a816403cf35059eab0be5df25c92\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\GradleFiles\caches\transforms-4\ea90a816403cf35059eab0be5df25c92\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\app\app\src\main\AndroidManifest.xml:5:5-24:19
+18        android:allowBackup="true"
+18-->C:\app\app\src\main\AndroidManifest.xml:6:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\GradleFiles\caches\transforms-4\ea90a816403cf35059eab0be5df25c92\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:icon="@android:drawable/sym_def_app_icon"
+21-->C:\app\app\src\main\AndroidManifest.xml:7:9-58
+22        android:label="RegistroApp"
+22-->C:\app\app\src\main\AndroidManifest.xml:8:9-36
+23        android:supportsRtl="true"
+23-->C:\app\app\src\main\AndroidManifest.xml:9:9-35
+24        android:testOnly="true"
+25        android:theme="@style/Theme.RegistroApp" >
+25-->C:\app\app\src\main\AndroidManifest.xml:10:9-49
+26        <activity
+26-->C:\app\app\src\main\AndroidManifest.xml:12:9-19:20
+27            android:name="com.example.registrationapp.MainActivity"
+27-->C:\app\app\src\main\AndroidManifest.xml:13:13-41
+28            android:exported="true" >
+28-->C:\app\app\src\main\AndroidManifest.xml:14:13-36
+29            <intent-filter>
+29-->C:\app\app\src\main\AndroidManifest.xml:15:13-18:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->C:\app\app\src\main\AndroidManifest.xml:16:17-69
+30-->C:\app\app\src\main\AndroidManifest.xml:16:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->C:\app\app\src\main\AndroidManifest.xml:17:17-77
+32-->C:\app\app\src\main\AndroidManifest.xml:17:27-74
+33            </intent-filter>
+34        </activity>
+35        <activity android:name="com.example.registrationapp.FormActivity" />
+35-->C:\app\app\src\main\AndroidManifest.xml:21:9-50
+35-->C:\app\app\src\main\AndroidManifest.xml:21:19-47
+36        <activity android:name="com.example.registrationapp.ConfirmationActivity" />
+36-->C:\app\app\src\main\AndroidManifest.xml:22:9-58
+36-->C:\app\app\src\main\AndroidManifest.xml:22:19-55
+37
+38        <provider
+38-->[androidx.emoji2:emoji2:1.2.0] C:\GradleFiles\caches\transforms-4\f7dba12544bb4175328d507da6884896\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+39            android:name="androidx.startup.InitializationProvider"
+39-->[androidx.emoji2:emoji2:1.2.0] C:\GradleFiles\caches\transforms-4\f7dba12544bb4175328d507da6884896\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+40            android:authorities="com.example.registrationapp.androidx-startup"
+40-->[androidx.emoji2:emoji2:1.2.0] C:\GradleFiles\caches\transforms-4\f7dba12544bb4175328d507da6884896\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+41            android:exported="false" >
+41-->[androidx.emoji2:emoji2:1.2.0] C:\GradleFiles\caches\transforms-4\f7dba12544bb4175328d507da6884896\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+42            <meta-data
+42-->[androidx.emoji2:emoji2:1.2.0] C:\GradleFiles\caches\transforms-4\f7dba12544bb4175328d507da6884896\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+43                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+43-->[androidx.emoji2:emoji2:1.2.0] C:\GradleFiles\caches\transforms-4\f7dba12544bb4175328d507da6884896\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+44                android:value="androidx.startup" />
+44-->[androidx.emoji2:emoji2:1.2.0] C:\GradleFiles\caches\transforms-4\f7dba12544bb4175328d507da6884896\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+45            <meta-data
+45-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\GradleFiles\caches\transforms-4\737f5d920a3ba4a96c3701e6fe2e66ee\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+46                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+46-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\GradleFiles\caches\transforms-4\737f5d920a3ba4a96c3701e6fe2e66ee\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+47                android:value="androidx.startup" />
+47-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\GradleFiles\caches\transforms-4\737f5d920a3ba4a96c3701e6fe2e66ee\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+48        </provider>
+49    </application>
+50
+51</manifest>

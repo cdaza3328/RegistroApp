@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.registrationapp-merged_res-28:/layout_activity_form.xml.flat",
+        "source": "com.example.registrationapp-main-30:/layout/activity_form.xml"
+    },
+    {
+        "merged": "com.example.registrationapp-merged_res-28:/layout_activity_main.xml.flat",
+        "source": "com.example.registrationapp-main-30:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.registrationapp-merged_res-28:/layout_activity_confirmation.xml.flat",
+        "source": "com.example.registrationapp-main-30:/layout/activity_confirmation.xml"
+    }
+]

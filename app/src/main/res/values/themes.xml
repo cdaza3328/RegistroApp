@@ -1,0 +1,3 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- El tema se define ahora en styles.xml para evitar duplicados -->
+</resources>
